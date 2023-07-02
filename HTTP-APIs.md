@@ -8,9 +8,9 @@ Uses [Coil](https://coil-kt.github.io/coil/) for svg and [Glide](https://bumptec
 
 ##### Responses
 
-> | http code     | content-type                      | response                                                            |
-> |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `200`         | `text/plain`                      | Image in base64 format                                              |
-> | `404`         | `application/json`                | `{"error":"image not found"}`                                       |
+| http code     | content-type                      | response                                                            |
+|:------------- |:--------------------------------- |:--------------------------------------------------------------------|
+| `200`         | `text/plain`                      | Image in base64 format                                              |
+| `404`         | `application/json`                | `{"error":"image not found"}`                                       |
 
 </details>
