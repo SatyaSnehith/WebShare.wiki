@@ -4,13 +4,13 @@
 
 Checks if the user id is valid. If the user id is valid, responds with same user id else responds with newly created user id.
 
-##### Parameters
+**Parameters**
 
 | name      |  type     | data type               | description                                                           |
 |:--------- |:--------- |:----------------------- |:--------------------------------------------------------------------- |
 | None      |  required | JSON                    | `{"os":"Linux","userId":"Njg4MzA0NzE0NjA1"}`                            |
 
-##### Responses
+**Responses**
 
 | http code     | content-type                      | response                                                            |
 |:------------- |:--------------------------------- |:--------------------------------------------------------------------|
@@ -25,7 +25,7 @@ Checks if the user id is valid. If the user id is valid, responds with same user
 Uses [Coil](https://coil-kt.github.io/coil/) for svg and [Glide](https://bumptech.github.io/glide/) for other image formats and video formats
 
 
-##### Responses
+**Responses**
 
 | http code     | content-type                      | response                                                            |
 |:------------- |:--------------------------------- |:--------------------------------------------------------------------|
